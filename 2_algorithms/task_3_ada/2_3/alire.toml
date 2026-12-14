@@ -1,0 +1,11 @@
+name = "2_3"
+description = "dir"
+version = "0.1.0-dev"
+
+authors = ["Recursive GCD and Extended GCD"]
+maintainers = ["Recursive GCD and Extended GCD <example@example.com>"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+executables = ["2_3"]
