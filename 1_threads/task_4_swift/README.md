@@ -17,5 +17,9 @@
 Количество слов в каждой строке, общее количество слов и время последовательной и параллельной обработки.
 
 ## Запуск программы
-
+```bash
+swiftc main.swift -O -o main.exe
+main.exe
+```
 ## Видео
+https://drive.google.com/file/d/104nmLdhTap0fUgIXtvjsHUQDnShof6Jn/view?usp=drive_link
