@@ -17,5 +17,8 @@
 Максимальный элемент массива, его позиция и время последовательного и параллельного поиска.
 
 ## Запуск программы
-
+```bash
+scala run Main.scala
+```
 ## Видео
+https://drive.google.com/file/d/15un8HeUdxD1szwaUT5ojfpiC_W-vEdf_/view?usp=drive_link
