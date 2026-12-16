@@ -17,5 +17,9 @@
 Факториал каждого введённого числа, выведенный в том же порядке, в котором числа были заданы.
 
 ## Запуск программы
-
+```bash
+nim c main.nim
+main.exe
+```
 ## Видео
+https://drive.google.com/file/d/1Ryt1W89kCgrowa5uSIcljA2zaAkfsZsR/view?usp=drive_link
