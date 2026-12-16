@@ -17,5 +17,10 @@
 Группы файлов с одинаковым содержимым; при реализации сравнения производительности — время последовательной и параллельной обработки.
 
 ## Запуск программы
-
+```bash
+dmd -of=duplicates.exe main.d
+duplicates.exe test
+duplicates.exe test_big
+```
 ## Видео
+https://drive.google.com/file/d/1jcKVeOl8yRNXcbzd_eS5x6wvdHa4sOBd/view?usp=drive_link
