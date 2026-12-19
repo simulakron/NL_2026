@@ -17,5 +17,10 @@
 Выходной файл с преобразованным TOML-подобным содержимым, в котором сохранены секции и пары ключ–значение.
 
 ## Запуск программы
+```bash
+zig build-exe main.zig -femit-bin=main.exe
+main.exe
+```
 
 ## Видео
+https://drive.google.com/file/d/1ECc95hF1cbieKOLNPorhRNgvIOeMh2DR/view?usp=drive_link
