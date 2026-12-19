@@ -17,5 +17,8 @@
 Копия исходного файла и статистика: количество строк, слов и символов.
 
 ## Запуск программы
-
+```bash
+perl main.pl
+```
 ## Видео
+https://drive.google.com/file/d/16g-LTvu2ZEpfJoMlepSuXnWi2mfHWFai/view?usp=drive_link
