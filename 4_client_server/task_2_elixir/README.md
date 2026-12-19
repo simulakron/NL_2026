@@ -17,5 +17,9 @@ TCP-подключение и арифметические выражения, �
 Числовой результат вычисления или сообщение об ошибке разбора/вычисления, отправленное клиенту.
 
 ## Запуск программы
-
+```bash
+elixir server.ex
+elixir client.ex
+```
 ## Видео
+https://drive.google.com/file/d/1-LayLBwB8iRXXYeapwdGXM-DN7kmY8yn/view?usp=drive_link
