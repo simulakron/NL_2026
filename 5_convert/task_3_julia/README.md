@@ -17,5 +17,9 @@
 XML-файл с отдельным элементом записи для каждой строки CSV и вложенными элементами для значений столбцов.
 
 ## Запуск программы
+```bash
+julia main.jl
+```
 
 ## Видео
+https://drive.google.com/file/d/1_F01U_2OpqsBimGB4_xuI_he1_90-kjx/view?usp=drive_link
