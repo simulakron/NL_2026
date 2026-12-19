@@ -17,5 +17,10 @@
 XML-файл, в котором каждый исходный объект представлен отдельной записью, а его поля — вложенными элементами.
 
 ## Запуск программы
+```bash
+ocamlc -o converter main.ml
+./converter input.json output.xml
+```
 
 ## Видео
+https://drive.google.com/file/d/1wkNCAPnwLVUuiPTNUt9hau7B1Nu2KpaQ/view?usp=drive_link
