@@ -17,5 +17,10 @@
 Файл, сохранённый клиентом, и сообщение о размере полученных данных; при ошибках — соответствующее сообщение.
 
 ## Запуск программы
+```bash
+cargo run --bin server
+cargo run --bin client
+```
 
 ## Видео
+https://drive.google.com/file/d/1UV3TTXIPLT2Qx3v-whhO1YnnDhdqJ0Ix/view?usp=drive_link
