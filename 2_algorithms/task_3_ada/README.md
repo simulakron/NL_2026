@@ -17,5 +17,9 @@
 Наибольший общий делитель чисел и коэффициенты x и y, для которых a*x + b*y равняется найденному НОД.
 
 ## Запуск программы
-
+```bash
+alr exec -- gprbuild -P 2_3.gpr
+bin/main.exe
+```
 ## Видео
+https://drive.google.com/file/d/1jFobaJrnnILEwdyXoypdkCR0nCyMSp6q/view?usp=drive_link
