@@ -17,5 +17,9 @@
 Общая сумма расходов, средний расход, суммы по категориям и сохранённый файл с результатами анализа.
 
 ## Запуск программы
-
+```bash
+kotlinc Main.kt -include-runtime -d program.jar
+java -Dfile.encoding=UTF-8 -jar program.jar
+```
 ## Видео
+https://drive.google.com/file/d/1PZ32HFc4T8yfXsjEXKxLcLNLcrswG3gP/view?usp=drive_link
