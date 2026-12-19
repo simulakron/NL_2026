@@ -17,5 +17,10 @@ TCP-подключение одного клиента и текстовые с�
 Текстовые ответы сервера и двусторонний обмен сообщениями до завершения соединения.
 
 ## Запуск программы
+```bash
+ruby server.rb
+ruby client.rb
+```
 
 ## Видео
+https://drive.google.com/file/d/1DCGbRrIwhJyLtKzIYLXT81gRHeBNuStX/view?usp=drive_link
