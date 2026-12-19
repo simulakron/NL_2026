@@ -17,5 +17,8 @@
 Максимальная стоимость выбранного набора, перечень выбранных предметов и их суммарный вес.
 
 ## Запуск программы
-
+```bash
+clojure -M main.clj
+```
 ## Видео
+https://drive.google.com/file/d/1HmLxdXCA1aaAtqayDMOdF3Ys8r5x8AeY/view?usp=drive_link
