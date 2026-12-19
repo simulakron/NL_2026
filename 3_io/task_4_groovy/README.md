@@ -17,5 +17,8 @@
 Список заметок и результаты поиска в консоли; изменения заметок сохраняются в текстовом файле.
 
 ## Запуск программы
-
+```bash
+groovy main.groovy
+```
 ## Видео
+https://drive.google.com/file/d/1DDqv2M8LAcOWEdkyd1ekQ6To5R7SrT08/view?usp=drive_link
