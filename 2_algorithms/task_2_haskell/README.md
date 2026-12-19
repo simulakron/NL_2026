@@ -17,5 +17,9 @@
 Все найденные варианты разбиения строки на палиндромы и общее количество вариантов.
 
 ## Запуск программы
-
+```bash
+ghc -o Main.exe Main.hs
+Main.exe
+```
 ## Видео
+https://drive.google.com/file/d/1ol0p2o1WZHVkMXDyytQJbr0ewVpKHj9w/view?usp=drive_link
