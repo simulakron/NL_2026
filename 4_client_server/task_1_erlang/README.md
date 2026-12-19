@@ -17,5 +17,9 @@ TCP-подключение клиента и текстовые команды �
 Ответы сервера на запросы клиента: определение слова, подтверждение добавления, результат проверки наличия либо сообщение об ошибке.
 
 ## Запуск программы
-
+```bash
+elixir server.ex
+elixir client.ex
+```
 ## Видео
+https://drive.google.com/file/d/1zhHY6LZ5QE57XpxXOtPfqHf5xtQWCONW/view?usp=drive_link
