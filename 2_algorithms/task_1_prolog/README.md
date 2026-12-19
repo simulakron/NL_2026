@@ -17,5 +17,8 @@
 Сообщение о наличии или отсутствии элемента в дереве; если элемент найден — путь от корня до соответствующего узла.
 
 ## Запуск программы
-
+```bash
+swipl -s main.pl
+```
 ## Видео
+https://drive.google.com/file/d/1bduaWSbVqSjZ4pFXS2i8n-xO2sDTS7tY/view?usp=drive_link
