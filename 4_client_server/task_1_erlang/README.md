@@ -18,8 +18,13 @@ TCP-подключение клиента и текстовые команды �
 
 ## Запуск программы
 ```bash
-elixir server.ex
-elixir client.ex
+erl
+c(dictionary_server).
+dictionary_server:start().
+
+erl
+c(dictionary_client).
+dictionary_client:start().
 ```
 ## Видео
 https://drive.google.com/file/d/1zhHY6LZ5QE57XpxXOtPfqHf5xtQWCONW/view?usp=drive_link
