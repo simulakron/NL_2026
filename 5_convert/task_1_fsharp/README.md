@@ -17,5 +17,8 @@
 Текстовая таблица с выровненными столбцами, выведенная в консоль и сохранённая в отдельный файл.
 
 ## Запуск программы
-
+```bash
+dotnet run
+```
 ## Видео
+https://drive.google.com/file/d/1mEeQtActyOlRDgjjYMF8GVt7VGPvbete/view?usp=drive_link
